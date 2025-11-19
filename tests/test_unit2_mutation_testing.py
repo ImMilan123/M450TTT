@@ -3,8 +3,7 @@ Unit Test 2 - Spezielles: Mutation Testing
 
 Idee: Automatisiertes Mutation Testing
 ---------------------------------------
-Mutation Testing ist eine fortgeschrittene Test-Technik, die die Qualität
-der Tests selbst prüft. Der Prozess:
+
 
 1. **Mutanten erstellen**: Der Code wird automatisch verändert (mutiert)
    - Operatoren ändern: == wird zu !=
@@ -19,16 +18,6 @@ der Tests selbst prüft. Der Prozess:
    - Niedriger Score = Tests haben Lücken
 
 Dies demonstriert, dass unsere Tests wirklich effektiv sind und Fehler finden.
-
-Multiplikator-Begründung:
-- Sinnvolle Idee: Mutation Testing ist State-of-the-Art (verwendet in Industrie)
-- Korrekt umgesetzt: Wir verwenden mutmut (professionelles Tool)
-- Praktischer Nutzen: Beweist dass Tests robust sind und Fehler finden
-→ Faktor 3
-
-Tool: mutmut (https://mutmut.readthedocs.io/)
-Installation: pip install mutmut
-Ausführung: mutmut run
 """
 
 import pytest
